@@ -8,11 +8,13 @@ jobs:
         run: echo "hello world i am build steps"
   test:
      runs-on: ubuntu-latest
+     needs: build
      steps:
        - name: Test step
          run: echo "this is test phase"
   deploy:
       runs-on: ubuntu-latest 
+      needs: test
       steps:
         - name: Deploying step
           run: echo "this is deploying phase"
