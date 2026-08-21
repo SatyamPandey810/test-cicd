@@ -2,7 +2,7 @@ name: satyam
 on: workflow_dispatch
 jobs:
   build:
-    runs_on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Build step
-       run: echo "hello world i am build steps"
+        run: echo "hello world i am build steps"
