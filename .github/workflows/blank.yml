@@ -5,6 +5,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build step
-        run: |
-             echo "hello world i am build steps"
-             echo  "take care"
+        run: echo "hello world i am build steps"
+  test:
+     runs-on: ubuntu-latest
+     steps:
+       - name: Test step
+         run: echo "this is test phase"
+  deploy:
+      runs-on: ubuntu-latest 
+      steps:
+        - name: Deploying step
+          run: echo "this is deploying phase"
+
+         
+    
+         
