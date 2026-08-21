@@ -1,8 +1,18 @@
 name: new-hello-world
-on: push
+on: 
+ push:
+  branches:
+   - main
+   - develop
+   - 'release/**'
+ pull_request:
+   types:
+     - opened
+   branches:
+     - main  
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: build step
-        run: echo "new-hello-world"
+        run: echo "new-hello-world pull based"
